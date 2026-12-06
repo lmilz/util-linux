@@ -17,6 +17,12 @@ mod options {
     pub const VERBOSE: &str = "verbose";
 }
 
+struct Range {
+    src_offset: u32,
+    dst_offset: u32,
+    length: u32,
+}
+
 #[cfg(target_os = "linux")]
 #[uucore::main]
 pub fn uumain(args: impl uucore::Args) -> UResult<()> {
