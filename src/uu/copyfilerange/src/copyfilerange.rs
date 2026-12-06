@@ -58,7 +58,7 @@ pub fn uu_app() -> Command {
             Arg::new(options::DESTINATION)
                 .help("destination file")
                 .required(true)
-                .value_parser(ValueParser::os_string()),
+                .value_parser(ValueParser::path_buf()),
         )
         .arg(
             Arg::new(options::RANGE)
